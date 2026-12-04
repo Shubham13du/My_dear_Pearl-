@@ -114,7 +114,7 @@
     ctx.globalAlpha=1;ctx.shadowBlur=0;
     if(!reduced)raf=requestAnimationFrame(draw);
   }
-  function startAnimation(){cancelAnimationFrame(raf);last=performance.now();draw(last);if(!reduced)raf=requestAnimationFrame(draw);}
+  function startAnimation(){cancelAnimationFrame(raf);last=performance.now();draw(last);}
   function toggleMusic(){
     if(!audio){
       const AC=window.AudioContext||window.webkitAudioContext;
